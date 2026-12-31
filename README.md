@@ -41,7 +41,9 @@ Limitations
 The model's performance depends on the quality and quantity of the available vibration recordings. Further testing is required before considering its use in an industrial environment.
 
 Author
+
 Alari David Osagie
 
 Internship
+
 Torodo – AI & Machine Learning Internship
