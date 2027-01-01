@@ -32,18 +32,6 @@ Methodology
 4. Model training using an 80/20 train-test split.
 5. Model evaluation using accuracy and a confusion matrix.
 
-Project Results
-
-Results will be added after model training and evaluation.
-
-Limitations
-
-The model's performance depends on the quality and quantity of the available vibration recordings. Further testing is required before considering its use in an industrial environment.
-
 Author
 
 Alari David Osagie
-
-Internship
-
-Torodo – AI & Machine Learning Internship
